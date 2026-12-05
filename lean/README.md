@@ -1,62 +1,56 @@
-# Lean 4 源码（11 个模块）
+# Lean 4 sources (11 modules)
 
-> 边界提示：源码 docstring 中的“解答/最终形式化解答”是简写，正式含义是“在 §边界 所列谱输入下的条件定理”；包根目录 `README.md` §边界 与 `audit.md` §2 是准确表述。
+> Boundary note: the words "solution" and "final formalized solution" in the source docstrings are shorthand. Their precise meaning is "a conditional theorem under the spectral inputs listed in the Boundary section". The root `README.md` (Boundary) and `audit.md` (Section 2) give the accurate statement.
 
-## 内容
+## Contents
 
-| 文件 | 作用 |
+| File | Role |
 |---|---|
-| `*.lean` | 11 个模块，自包含于 Mathlib 之上 |
-| `build-log.txt` | 本轮完整构建输出（11/11；41 条 axiom 报告在 `logs/`） |
-| `logs/` | 逐模块编译日志，含 `#print axioms` 的实际输出 |
-| `verify.sh` | 本机使用的守卫脚本（路径需按你的环境设置） |
+| `*.lean` | 11 modules, self-contained on top of Mathlib |
+| `build-log.txt` | Full build output (11/11; the 41 axiom reports are in `logs/`) |
+| `logs/` | Per-module build logs, including the actual `#print axioms` output |
+| `verify.sh` | Local guard script (set the toolchain path for your environment) |
 
-模块与依赖：
+Module dependencies:
 
 ```
-Mathlib ─┬─ ShellSum            （Weyl 界 ⇒ 对数壳层求和）
-         ├─ SpectralZetaCore    （核估计 ⇒ Z₁ 竖直界；hZ₀_rep ⇒ (A.6)）
-         ├─ RouteA              （极点项、紧区间项、尾项、指数组装）
+Mathlib ─┬─ ShellSum            (Weyl bound ⇒ logarithmic shell summation)
+         ├─ SpectralZetaCore    (kernel estimate ⇒ vertical bound for Z₁; hZ₀_rep ⇒ (A.6))
+         ├─ RouteA              (pole term, compact interval, tail, exponential assembly)
          ├─ SpectralTail, RouteBParams, GammaLower, MellinContinuation
          ├─ ZetaGrowth
-         └─ SpectralZetaComplete（延拓 + 主定理，导入 RouteA/SpectralZetaCore/ShellSum）
+         └─ SpectralZetaComplete (continuation + main theorem; imports RouteA/SpectralZetaCore/ShellSum)
 HeatGrowth ← ZetaGrowth, GammaLower, MellinContinuation
-LiteratureGrowth （独立）
+LiteratureGrowth (independent)
 ```
 
-## 工具链
+## Toolchain
 
-- Lean `4.36.0`（`leanprover/lean4:v4.36.0`）
+- Lean `4.36.0` (`leanprover/lean4:v4.36.0`)
 - Mathlib git HEAD `57a7fed010852707da48a31fcae4edae58d8f4ba`
-- 构建时每模块上限 8192 MiB、90 秒、单线程
+- Per-module limits during the build: 8192 MiB, 90 seconds, single-threaded
 
-模块之间用裸名互相导入（如 `import RouteA`），因此 11 个文件必须放在**同一个目录**里编译，
-并且该目录需要能找到 Mathlib 的 olean。
+The modules import each other by bare names (for example `import RouteA`), so all 11 files must be compiled in the same directory, and that directory must be able to find Mathlib's oleans.
 
-## 复跑
+## Reproducing the check
 
-本机使用一个带 olean 搜索路径的守卫脚本，逐个模块调用 `lean`：
+The local run uses a guard script with an olean search path and calls `lean` module by module:
 
 ```bash
 LEAN_CHECK=/path/to/lean_check.sh bash verify.sh
 ```
 
-`verify.sh` 会把源码复制到同盘临时目录、编译 11 个模块、校验源码 SHA-256 未被改动，
-最后打印 `ALL ELEVEN MODULES OK`。若你已有自己的 Lake 工程，也可以把这 11 个文件放进
-`src/`（`srcDir = "src"`）后 `lake build`，前提是 Mathlib 版本与上表一致。
+`verify.sh` copies the sources to a temporary directory on the same drive, compiles the 11 modules, verifies that the source SHA-256 hashes did not change, and finally prints `ALL ELEVEN MODULES OK`. If you already have a Lake project, you can also put the 11 files in `src/` (`srcDir = "src"`) and run `lake build`, provided the Mathlib version matches the one above.
 
-## 预期结果
+## Expected result
 
-- 11 个模块 `rc=0`，总日志末行 `ALL ELEVEN MODULES OK`；
-- 41 条 `#print axioms`（见 `logs/`）全部为 `[propext, Classical.choice, Quot.sound]`；
-- 无 `sorry`、`admit`、`axiom`、`native_decide`；
-- 只有 linter 级 `warning`（未使用变量、`<;>` 写法），无 `error`。
+- 11 modules with `rc=0`; the final log line is `ALL ELEVEN MODULES OK`;
+- 41 `#print axioms` entries (see `logs/`), all equal to `[propext, Classical.choice, Quot.sound]`;
+- no `sorry`, `admit`, `axiom`, or `native_decide`;
+- only linter-level `warning`s (unused variables, `<;>` style), no `error`s.
 
-`GammaLower` 与 `MellinContinuation` 自身没有 `#print axioms`，它们的结论由
-`HeatGrowth` 中的定理覆盖；`SpectralZetaComplete` 不导入这两个文件，路线 A 的最终模块也不用它们。注意 `HeatGrowth` 不在路线 A
-的最终依赖链上，是另一条独立路线。
+`GammaLower` and `MellinContinuation` have no `#print axioms` of their own; their conclusions are covered by theorems in `HeatGrowth`. `SpectralZetaComplete` does not import these two files, and the final Route A module does not use them. Note that `HeatGrowth` is not on the final dependency chain of Route A; it is an independent route.
 
-## 边界
+## Boundary
 
-这些定理以抽象谱数据为参数（Weyl 界、核估计、磨光密度、积分表示等）。
-机器检验覆盖"给定这些输入后的解析推理"，不包括真实流形上的谱数据构造。
+These theorems take abstract spectral data as parameters (Weyl bound, kernel estimate, smoothed density, integral representation, and so on). The machine check covers "the analytic reasoning after these inputs are granted"; it does not construct the spectral data on a real manifold.
