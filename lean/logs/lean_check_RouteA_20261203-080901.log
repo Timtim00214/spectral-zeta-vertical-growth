@@ -1,0 +1,24 @@
+==== lean_check 2026-12-03 08:09:01 ====
+file   : /d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/RouteA.lean
+mem    : 8192 MiB hard cap (lean --memory)
+fuse   : 90s hard wall-clock (timeout --kill-after=10s)
+threads: 1
+base   : D:/桌面/math/shared (toolchain + prebuilt oleans, read-only)
+proj   : D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/.lake/build/lib/lean
+lean   : Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+---------------------------------------
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/RouteA.lean:138:66: warning: Variable name `hC₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RouteA.routeA_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteA.routeA_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteA.norm_pole_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteA.norm_tail_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteA.norm_interval_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteA.t_mem_Ioo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteA.no_pole_on_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+---------------------------------------
+rc=0 elapsed=75s

@@ -1,0 +1,23 @@
+==== lean_check 2026-12-03 08:11:27 ====
+file   : /d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/GammaLower.lean
+mem    : 8192 MiB hard cap (lean --memory)
+fuse   : 90s hard wall-clock (timeout --kill-after=10s)
+threads: 1
+base   : D:/桌面/math/shared (toolchain + prebuilt oleans, read-only)
+proj   : D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/.lake/build/lib/lean
+lean   : Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+---------------------------------------
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/GammaLower.lean:11:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/GammaLower.lean:13:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/GammaLower.lean:11:36: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/GammaLower.lean:13:68: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+---------------------------------------
+rc=0 elapsed=14s

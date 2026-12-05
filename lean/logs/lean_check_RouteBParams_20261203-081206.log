@@ -1,0 +1,18 @@
+==== lean_check 2026-12-03 08:12:06 ====
+file   : /d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/RouteBParams.lean
+mem    : 8192 MiB hard cap (lean --memory)
+fuse   : 90s hard wall-clock (timeout --kill-after=10s)
+threads: 1
+base   : D:/桌面/math/shared (toolchain + prebuilt oleans, read-only)
+proj   : D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/.lake/build/lib/lean
+lean   : Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+---------------------------------------
+'RouteBParams.alpha_lt_kParam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBParams.LParam_sub_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBParams.alpha_le_LParam_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBParams.kappa_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBParams.kappa_eq_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBParams.one_dim_params' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RouteBParams.packaged_kappa_ge_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+---------------------------------------
+rc=0 elapsed=12s

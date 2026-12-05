@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the Zenodo record below."
+title: "Polynomial growth of spectral zeta functions on vertical lines"
+authors:
+  - family-names: "谭"
+    given-names: "睿"
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24863738
+url: "https://doi.org/10.5281/zenodo.24863738"
+license: CC-BY-4.0
+type: article
+version: 1.0.0

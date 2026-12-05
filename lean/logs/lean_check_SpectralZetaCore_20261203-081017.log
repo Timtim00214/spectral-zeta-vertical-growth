@@ -1,0 +1,58 @@
+==== lean_check 2026-12-03 08:10:17 ====
+file   : /d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaCore.lean
+mem    : 8192 MiB hard cap (lean --memory)
+fuse   : 90s hard wall-clock (timeout --kill-after=10s)
+threads: 1
+base   : D:/桌面/math/shared (toolchain + prebuilt oleans, read-only)
+proj   : D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/.lake/build/lib/lean
+lean   : Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+---------------------------------------
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaCore.lean:35:5: warning: Variable name `hμ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hμ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaCore.lean:35:25: warning: Variable name `hmono` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hmono
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaCore.lean:35:54: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaCore.lean:36:5: warning: Variable name `hWeyl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hWeyl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaCore.lean:144:61: warning: Variable name `hc1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'SpectralZetaCore.Z₁_vertical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaCore.compactPart_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaCore.tailPart_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaCore.integral_Ioi_one_cpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaCore.Z₀_eq_A6' depends on axioms: [propext, Classical.choice, Quot.sound]
+---------------------------------------
+rc=0 elapsed=21s

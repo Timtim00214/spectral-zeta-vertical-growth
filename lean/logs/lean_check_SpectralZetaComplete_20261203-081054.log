@@ -1,0 +1,35 @@
+==== lean_check 2026-12-03 08:10:54 ====
+file   : /d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaComplete.lean
+mem    : 8192 MiB hard cap (lean --memory)
+fuse   : 90s hard wall-clock (timeout --kill-after=10s)
+threads: 1
+base   : D:/桌面/math/shared (toolchain + prebuilt oleans, read-only)
+proj   : D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/.lake/build/lib/lean
+lean   : Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+---------------------------------------
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaComplete.lean:97:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaComplete.lean:97:40: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaComplete.lean:157:13: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/SpectralZetaComplete.lean:294:16: warning: Variable name `A` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SpectralZetaComplete.Z₀cleared_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaComplete.Z_eq_Z₀A6_add_Z₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaComplete.spectral_zeta_polynomial_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaComplete.spectral_zeta_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaComplete.spectral_zeta_growth_of_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralZetaComplete.spectral_zeta_isBigO_of_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+---------------------------------------
+rc=0 elapsed=14s

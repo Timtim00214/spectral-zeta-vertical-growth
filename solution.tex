@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.7cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\setlength{\parskip}{0.35em}
+\title{Polynomial growth of spectral zeta functions on vertical lines}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\noindent\textit{This note answers a question from the CUHK-Shenzhen AI Math Problems list (Problem 9).}
+\medskip
+
+\noindent\textbf{Answer.}\quad
+Yes. One may take \(\kappa=2\delta\). In fact the estimate with \((1+|y|)^{2\delta}\) holds for all \(y\in\mathbb R\) on the line \(\Re s=n/2-\delta\) (which contains no pole, since \(0<\delta<1\)).
+
+Use the standard convention of omitting the zero eigenvalues in the spectral zeta function. If \(n=0\), the positive spectrum is empty and the conclusion is immediate. Otherwise we may work on a connected component, since a compact manifold has finitely many components and the positive-spectrum zeta functions add.
+
+Write \(\mu_j=\sqrt{\lambda_j}>0\) for the positive frequencies, with multiplicity, \(N(u)=\#\{j:\mu_j<u\}\), and \(Z(z)=\zeta(\Delta_g;z/2)\). Weyl's upper bound gives \(N(u)=O((1+u)^n)\) for \(u\ge0\). Choose a real even Schwartz function \(\rho\) with \(\widehat\rho=1\) near zero and with smooth Fourier transform supported in a sufficiently small neighborhood of zero. Use the same \(\rho\) for the two references below, taking the Fourier support also inside the interval prescribed by Li--Strohmaier (less than half the injectivity radius); both conditions are open, so one choice of \(\rho\) satisfies them simultaneously. Fix \(0<c<\min(1/2,\mu_1/2,1/\operatorname{diam}M)\) (the bound \(2c<1\) is the one required by LPS \S7.1). Put \(N_0=\rho*N\), where \(N=0\) on the negative axis. In \(\Re z>n\), integration of the counting function gives
+\[
+Z(z)=z\int_c^\infty u^{-z-1}N(u)\,du=Z_0(z)+Z_1(z),
+\quad Z_0(z)=z\int_c^\infty u^{-z-1}N_0(u)\,du.
+\]
+The first equality follows from \(z\int_{\mu_j}^\infty u^{-z-1}du=\mu_j^{-z}\), summed using absolute convergence. The integrals for \(N_0\) and \(N-N_0\) converge there by the Weyl upper bound and Schwartz decay.
+
+To estimate \(Z_1\), let \(H(u)=\mathbf1_{u>0}\) and \(\rho_1=H-\rho*H\). With the scalar kernel of Lapointe--Polterovich--Safarov (LPS), equation (7.1.2),
+\[
+h_1(z,\mu)=z\int_c^\infty u^{-z-1}\rho_1(u-\mu)\,du,
+\qquad Z_1(z)=\sum_j h_1(z,\mu_j).
+\]
+For the equality in \(\Re z>n\), use \(N=\sum_jH(\cdot-\mu_j)\) and \(N-N_0=\sum_j\rho_1(\cdot-\mu_j)\). The interchange in the latter Mellin integral is absolute: \(\rho_1\) is rapidly decreasing at both ends, and \(\sum_j|\rho_1(u-\mu_j)|\le C(1+u)^n\) for \(u\ge c\). Indeed, frequencies up to \(2(1+u)\) contribute \(O((1+u)^n)\) by counting, and for larger frequencies Schwartz tail bounds (valid for \(\rho_1\) away from zero) give a summable majorant \(C_q(1+\mu_j)^{-q}\), \(q>n\). The convolution with \(N\) is justified by integrating the sum of step functions against \(|\rho|\) and the same Weyl bound. The LPS kernel is entire in \(z\) and decays faster than any power of \(\mu\) on compact \(z\)-sets, by the estimates in the proof of Lemma 7.1.5. Thus the series defines an entire continuation by local uniform convergence.
+
+For fixed \(t<n\), LPS (7.1.6), with parameters \(n-t\) and \(2\), gives, for \(V=(1+v^2)^{1/2}\) and a constant \(C_t=C_{t,n-t}\) depending on \(\delta\),
+\[
+|h_1(t+iv,\mu)|\le C_t V^{n-t}\mu^{-n}(1+|\log V-\log\mu|)^{-2}.
+\]
+On each shell \([\mu_1e^k,\mu_1e^{k+1})\), \(k\ge0\), the sum of \(\mu_j^{-n}\) is bounded uniformly in \(k\) by the Weyl upper bound. With \(L=\log(V/\mu_1)\), the supremum of the log weight on the shell is at most \(4(1+|L-k|)^{-2}\). The sum of these bounds over \(k\ge0\) is uniform in \(L\), since the full integer sum of \((1+|L-k|)^{-2}\) is bounded uniformly by grouping integers by their distance from \(L\). Hence \(|Z_1(t+iv)|\le C'_t V^{n-t}\).
+
+For the smooth term, let \(D=N_0'=\rho*N'\) with \(N'=\sum_j\delta_{\mu_j}\). Apply Li--Strohmaier (1.18) with \(P=\Delta_g\), \(A=I\), and dimension \(d=n\), so the powers are \(u^{n-k-1}\); here LS's \(\lambda_j\) is the frequency \(\mu_j\) (since \(P\varphi_j=\lambda_j^2\varphi_j\)) and \(Z=\zeta_{\mathrm{LS}}\). Their counting function (1.19) includes zero modes. Removing them changes the smoothed density by the Schwartz function \((\dim\ker\Delta_g)\rho(u)\) and leaves all coefficients unchanged. By the residue identification following (1.21), the coefficient of \(u^{n-2}\) is \(\operatorname{Res}_{z=n-1}Z(z)=0\), because the pole set in the problem gives possible poles of \(Z\) only at \(n,n-2,n-4,\ldots\). Therefore
+\[
+D(u)=A_0u^{n-1}+E(u),\qquad |E(u)|\le C_Eu^{n-3}\quad(u\ge1).
+\]
+The bound extends down to \(1\) by continuity. The Schwartz bounds and Weyl counting also give \(N_0(u)=O((1+u)^n)\) for \(u\ge0\) and boundedness of \(D\) on \([c,1]\): for \(u\in[c,1]\), the finitely many \(\mu_j\le2\) contribute \(O(1)\), while the tail is bounded by \(\sum_{\mu_j>2}(1+\mu_j)^{-q}=O(1)\) for \(q>n\), using Weyl. Integrating by parts for \(\Re z>n\) and splitting at \(1\) yields
+\[
+Z_0(z)=c^{-z}N_0(c)+\int_c^1 u^{-z}D(u)\,du+\frac{A_0}{z-n}+\int_1^\infty u^{-z}E(u)\,du.
+\]
+The upper boundary term vanishes by the bound on \(N_0\). The tail integral is absolutely and locally uniformly convergent on \(\Re z>n-2\), so this formula extends \(Z_0\) meromorphically to that half-plane. On the fixed line \(t=n-2\delta\) it gives
+\[
+|Z_0(t+iv)|\le c^{-t}|N_0(c)|+\|D\|_{L^\infty[c,1]}\int_c^1u^{-t}\,du+\frac{|A_0|}{2\delta}+\frac{C_E}{2(1-\delta)}.
+\]
+
+By uniqueness of meromorphic continuation the identity \(Z=Z_0+Z_1\) holds on \(\Re z>n-2\). Taking \(z=n-2\delta+2iy\) now gives
+\[
+|\zeta(\Delta_g;n/2-\delta+iy)|\le C_{M,g,\delta}(1+|y|)^{2\delta}.
+\]
+In particular this is \(O(|y|^{2\delta})\) as \(|y|\to\infty\).
+
+\section*{References}
+\begin{itemize}
+\item H. Lapointe, I. Polterovich, and Y. Safarov, Average growth of the spectral function on a Riemannian manifold, \S{}7.1, especially (7.1.2) and Lemma 7.1.5. \url{https://arxiv.org/abs/0803.4171v2}
+\item L. Li and A. Strohmaier, The local counting function of operators of Dirac and Laplace type, (1.18), (1.19), and the paragraph following (1.21). \url{https://arxiv.org/abs/1509.00198v1}
+\end{itemize}
+\end{document}

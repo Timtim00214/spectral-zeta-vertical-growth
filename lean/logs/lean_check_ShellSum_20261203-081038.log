@@ -1,0 +1,13 @@
+==== lean_check 2026-12-03 08:10:38 ====
+file   : /d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/ShellSum.lean
+mem    : 8192 MiB hard cap (lean --memory)
+fuse   : 90s hard wall-clock (timeout --kill-after=10s)
+threads: 1
+base   : D:/桌面/math/shared (toolchain + prebuilt oleans, read-only)
+proj   : D:/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/src/.lake/build/lib/lean
+lean   : Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+---------------------------------------
+'ShellSum.lattice_log_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellSum.shell_sum_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+---------------------------------------
+rc=0 elapsed=16s

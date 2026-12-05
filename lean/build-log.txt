@@ -1,0 +1,24 @@
+run=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ
+[lean_check] OK  RouteA  (75s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_RouteA_20261203-080901.log
+[lean_check] OK  SpectralZetaCore  (21s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_SpectralZetaCore_20261203-081017.log
+[lean_check] OK  ShellSum  (16s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_ShellSum_20261203-081038.log
+[lean_check] OK  SpectralZetaComplete  (14s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_SpectralZetaComplete_20261203-081054.log
+[lean_check] OK  ZetaGrowth  (19s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_ZetaGrowth_20261203-081108.log
+[lean_check] OK  GammaLower  (14s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_GammaLower_20261203-081127.log
+[lean_check] OK  SpectralTail  (15s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_SpectralTail_20261203-081141.log
+[lean_check] OK  MellinContinuation  (9s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_MellinContinuation_20261203-081156.log
+[lean_check] OK  RouteBParams  (12s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_RouteBParams_20261203-081206.log
+[lean_check] OK  HeatGrowth  (13s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_HeatGrowth_20261203-081219.log
+[lean_check] OK  LiteratureGrowth  (13s, mem<=8192MiB)  log=/d/桌面/agent/mathM78/泽塔函数述职增长/_revision-r3/lean11/run.exLNcQ/logs/lean_check_LiteratureGrowth_20261203-081232.log
+src/GammaLower.lean: OK
+src/HeatGrowth.lean: OK
+src/LiteratureGrowth.lean: OK
+src/MellinContinuation.lean: OK
+src/RouteA.lean: OK
+src/RouteBParams.lean: OK
+src/ShellSum.lean: OK
+src/SpectralTail.lean: OK
+src/SpectralZetaComplete.lean: OK
+src/SpectralZetaCore.lean: OK
+src/ZetaGrowth.lean: OK
+ALL ELEVEN MODULES OK

@@ -1,0 +1,7 @@
+The proof gives the explicit admissible exponent κ = 2δ, valid on the whole line.
+
+Convention: the spectral sum runs over the positive spectrum; the zero eigenvalue is omitted, as is standard for ζ(Δ_g; s).
+
+References used, both cited in the proof: H. Lapointe, I. Polterovich and Y. Safarov, Average growth of the spectral function on a Riemannian manifold, arXiv:0803.4171v2, §7.1: (7.1.2), Lemma 7.1.5, Corollary 7.2.1. L. Li and A. Strohmaier, The local counting function of operators of Dirac and Laplace type, arXiv:1509.00198v1: (1.18), (1.19) and the residue discussion following (1.21).
+
+A companion Lean 4 development checks the analytic argument from its stated inputs, including the Weyl-to-shell estimate, the continuation identity, and the final growth bound. The geometric spectral data, the cited spectral estimates, and the identifications of the smoothed and remainder terms with the spectral Mellin integrals are supplied by the written proof and its references.
